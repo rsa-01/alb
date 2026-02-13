@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will You Be My Valentine? 💖</title>
+  <meta name="description" content="A playful, romantic Valentine's Day proposal with a voxel Minecraft-inspired art style.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Video (static initially, plays on Yes) -->
+  <video id="bg-video" muted loop playsinline preload="auto">
+    <source src="Make_a_video_1080p_202602132117.mp4" type="video/mp4">
+  </video>
+
+  <!-- Gradient Overlay -->
+  <div id="gradient-overlay"></div>
+
+  <!-- Scene: Clouds, Sparkles, Grass -->
+  <div id="scene">
+    <!-- Voxel Clouds -->
+    <div class="voxel-cloud cloud-1">
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+    </div>
+    <div class="voxel-cloud cloud-2">
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+    </div>
+    <div class="voxel-cloud cloud-3">
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+      <div class="cube cloud-cube"></div>
+    </div>
+
+    <!-- Sparkles container (JS will populate) -->
+    <div id="sparkles"></div>
+
+    <!-- Floating ambient hearts container -->
+    <div id="ambient-hearts"></div>
+
+    <!-- Grass Floor -->
+    <div id="grass-floor">
+      <div class="grass-layer grass-top"></div>
+      <div class="grass-layer grass-dirt"></div>
+    </div>
+  </div>
+
+  <!-- Popup Modal -->
+  <div id="popup-overlay">
+    <div id="popup-modal">
+      <div class="modal-inner">
+        <!-- Voxel Heart Decoration -->
+        <div class="voxel-heart-deco">
+          <div class="heart-pixel"></div>
+          <div class="heart-pixel"></div>
+          <div class="heart-pixel"></div>
+          <div class="heart-pixel"></div>
+          <div class="heart-pixel"></div>
+          <div class="heart-pixel"></div>
+          <div class="heart-pixel"></div>
+          <div class="heart-pixel"></div>
+          <div class="heart-pixel"></div>
+        </div>
+        <h1 id="proposal-text">Will you be my Valentine, Push? 💖</h1>
+        <div class="button-row">
+          <button id="btn-yes" class="voxel-btn btn-yes">🌹 Yes</button>
+          <button id="btn-no" class="voxel-btn btn-no">💔 No</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Celebration Container -->
+  <div id="celebration" class="hidden">
+    <div id="hearts-container"></div>
+    <div id="success-message">
+      <span>YAYYY 💖</span>
+      <br>
+      <span class="sub-msg">You just made me the happiest person alive!</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
